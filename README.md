@@ -31,6 +31,7 @@ To replicate the issue on your local environment:
    ```bash
    git clone https://github.com/Hiralvala563/gsap-safari-fallback-demo.git
    cd gsap-safari-fallback
+   git checkout 8e9cf9da52226148bc6ac838316786a60ca85d7a
 
 2. **Install dependencies**
    ```bash
@@ -50,3 +51,31 @@ To replicate the issue on your local environment:
 
 
 This confirms that GSAP initialization failed in Safari due to lack of `requestIdleCallback` support.   
+
+## ✅ How to Run the Fixed Code
+
+To verify the successful implementation of the `requestIdleCallback` fallback fix:
+
+1.  **Checkout the fixed commit** (The code in your repository's `main` branch might already contain the fix, but this step ensures you are on the specific fixed version).
+
+    ```bash
+    git clone https://github.com/Hiralvala563/gsap-safari-fallback-demo.git
+    cd gsap-safari-fallback
+    ```
+2.  **Start the development server** (if it's not already running)
+
+    ```bash
+    yarn dev
+    ```
+
+3.  **Open the app in Safari**
+    Navigate to: `http://localhost:3000`
+
+
+4.  **Check the Developer Console**
+    Press **⌘ + Option + C**.
+
+    * **Expected Result:** You will **not** see the `ReferenceError`. Instead, you will see the console warning message indicating the successful fallback:
+        ```
+        requestIdleCallback unsupported. Falling back to setTimeout for GSAP init.
+        ```
