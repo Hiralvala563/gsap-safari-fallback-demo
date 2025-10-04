@@ -61,6 +61,7 @@ To verify the successful implementation of the `requestIdleCallback` fallback fi
     ```bash
     git clone https://github.com/Hiralvala563/gsap-safari-fallback-demo.git
     cd gsap-safari-fallback
+    git checkout 0e496578d41e3319d44a12d1b66ab0b7a7d59400
     ```
 2.  **Start the development server** (if it's not already running)
 
